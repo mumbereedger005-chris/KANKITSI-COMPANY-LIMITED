@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Business Loans – Kankitsi Company Limited</title>
   <meta name="description" content="Kankitsi Company Limited offers business loans to traders, contractors, and entrepreneurs in Kasese, Uganda. Flexible terms and local service." />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome: lets us use simple icon tags like <i class="fa fa-phone"></i> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
 </head>
 <body>
 
@@ -15,25 +17,39 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="logo">
-        <span class="logo-icon">🏗</span>
+        <span class="logo-icon"><i class="fa fa-building"></i></span>
         <span class="logo-text">Kankitsi <span class="logo-thin">Company Limited</span></span>
       </a>
-      <button class="nav-toggle" aria-label="Open menu">
+      <button class="nav-toggle" id="sidebar-toggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
-      <nav class="main-nav" id="main-nav">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="construction.html">Construction &amp; Civil Works</a></li>
-          <li><a href="supplies.html">Supplies</a></li>
-          <li><a href="loans.html" class="active">Business Loans</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="contact.html" class="btn btn-nav">Contact</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="sidebar-logo-icon"><i class="fa fa-building"></i></span>
+      <span class="sidebar-logo-text">Kankitsi</span>
+      <button class="sidebar-close" id="sidebar-close" aria-label="Close menu"><i class="fa fa-times"></i></button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="index.html"><span class="sidebar-icon"><i class="fa fa-home"></i></span> Home</a></li>
+        <li><a href="construction.html"><span class="sidebar-icon"><i class="fa fa-building"></i></span> Construction &amp; Civil Works</a></li>
+        <li><a href="supplies.html"><span class="sidebar-icon"><i class="fa fa-cube"></i></span> Supplies</a></li>
+        <li><a href="loans.html" class="active"><span class="sidebar-icon"><i class="fa fa-credit-card"></i></span> Business Loans</a></li>
+        <li><a href="projects.html"><span class="sidebar-icon"><i class="fa fa-file-text"></i></span> Projects</a></li>
+        <li><a href="about.html"><span class="sidebar-icon"><i class="fa fa-user"></i></span> About Us</a></li>
+        <li><a href="contact.html" class="sidebar-contact-link"><span class="sidebar-icon"><i class="fa fa-phone"></i></span> Contact</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <p><i class="fa fa-map-marker" style="margin-right:8px;"></i>Kasese, Uganda</p>
+      <p><i class="fa fa-phone" style="margin-right:8px;"></i>+256 773 836 688</p>
+    </div>
+  </aside>
 
   <!-- PAGE HERO -->
   <section class="page-hero">
@@ -54,24 +70,24 @@
 
       <div class="loan-types-grid">
         <div class="loan-type-card">
-          <div class="loan-icon">💼</div>
+          <div class="loan-icon"></div>
           <h3>Working Capital Loan</h3>
           <p>Cover day-to-day business costs, buy stock, or bridge a cash flow gap. Suitable for traders, retailers, and service businesses that need short-term finance.</p>
         </div>
         <div class="loan-type-card">
-          <div class="loan-icon">🏗</div>
+          <div class="loan-icon"></div>
           <h3>Asset Finance</h3>
           <p>Finance equipment, tools, vehicles, or machinery that your business needs to operate and grow. Repayments are structured around the asset's productive life.</p>
         </div>
         <div class="loan-type-card">
-          <div class="loan-icon">📈</div>
+          <div class="loan-icon"></div>
           <h3>Business Expansion Loan</h3>
           <p>Invest in growing your business — open a new branch, expand your premises, or take on a larger contract with the finance to match.</p>
         </div>
       </div>
 
       <div class="loan-disclaimer">
-        <p><strong>⚠️ Important:</strong> Interest rates, loan amounts, repayment periods, and eligibility requirements are confirmed at the time of application and depend on your business profile and creditworthiness. The information on this page is for general guidance only. All loan terms must be agreed in writing with our office before any funds are disbursed. Please visit us or call to get accurate, current information about our loan products.</p>
+        <p><strong>Note:</strong> Interest rates, loan amounts, repayment periods, and eligibility requirements are confirmed at the time of application and depend on your business profile and creditworthiness. The information on this page is for general guidance only. All loan terms must be agreed in writing with our office before any funds are disbursed. Please visit us or call to get accurate, current information about our loan products.</p>
       </div>
     </div>
   </section>
@@ -202,42 +218,42 @@
     <div class="container">
       <div class="quote-form-wrap">
         <div class="quote-form-intro">
-          <h2>Enquire About a Business Loan</h2>
+          <h2>Inquire About a Business Loan</h2>
           <p>Fill in the form and our team will get back to you to discuss your options. There is no commitment at this stage — just a conversation.</p>
           <div class="contact-info-list">
             <div class="contact-info-item">
-              <span class="icon">📞</span>
+              <span class="icon"><i class="fa fa-phone" style="margin-right:8px;"></i></span>
               <div>
                 <strong>Call us directly</strong>
-                <span><a href="tel:+256000000000">+256 000 000 000</a></span>
+                <span><a href="tel:+256773836688">+256 773 836 688</a></span>
               </div>
             </div>
             <div class="contact-info-item">
-              <span class="icon">✉️</span>
+              <span class="icon"></span>
               <div>
                 <strong>Email</strong>
-                <span><a href="mailto:loans@kankitsi.co.ug">loans@kankitsi.co.ug</a></span>
+                <span><a href="mailto:libotechs@gmail.com">libotechs@gmail.com</a></span>
               </div>
             </div>
             <div class="contact-info-item">
-              <span class="icon">📍</span>
+              <span class="icon"><i class="fa fa-map-marker" style="margin-right:8px;"></i></span>
               <div>
                 <strong>Visit our office</strong>
                 <span>Plot 6 Alexander Street, Kasese Municipality, Kasese District, Uganda</span>
               </div>
             </div>
             <div class="contact-info-item">
-              <span class="icon">🕐</span>
+              <span class="icon"></span>
               <div>
                 <strong>Office hours</strong>
-                <span>Monday – Friday: 8:00am – 5:00pm</span>
+                <span>Monday – Friday: 8:00am – 6:00pm</span>
               </div>
             </div>
           </div>
         </div>
 
         <div class="form-card">
-          <h3>Loan Enquiry Form</h3>
+          <h3>Loan Inquiry Form</h3>
           <form action="contact.html" method="get">
             <div class="form-row">
               <div class="form-group">
@@ -287,53 +303,37 @@
         <p>Call or visit us — we will explain your options and answer every question before you commit.</p>
       </div>
       <div class="contact-strip-actions">
-        <a href="tel:+256000000000" class="btn btn-primary">📞 Call Us Now</a>
+        <a href="tel:+256000000000" class="btn btn-primary"><i class="fa fa-phone" style="margin-right:8px;"></i>Call Us Now</a>
         <a href="contact.html" class="btn btn-outline-light">Send a Message</a>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
+    <!-- FOOTER — four columns: brand, services, company, contact -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo footer-logo">
-          <span class="logo-icon">🏗</span>
+          <span class="logo-icon"><i class="fa fa-building"></i></span>
           <span class="logo-text">Kankitsi <span class="logo-thin">Company Limited</span></span>
         </a>
         <p>Construction, supplies, and business loans serving Kasese and the Rwenzori region of Uganda.</p>
       </div>
-      <div class="footer-links">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="construction.html">Construction &amp; Civil Works</a></li>
-          <li><a href="supplies.html">General Supplies</a></li>
-          <li><a href="loans.html">Business Loans</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="projects.html">Our Projects</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
+      <div class="footer-links"><h4>Services</h4><ul><li><a href="construction.html">Construction &amp; Civil Works</a></li><li><a href="supplies.html">General Supplies</a></li><li><a href="loans.html">Business Loans</a></li></ul></div>
+      <div class="footer-links"><h4>Company</h4><ul><li><a href="projects.html">Our Projects</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
       <div class="footer-contact">
         <h4>Contact Us</h4>
-        <p>📍 Kasese Town, Kasese District, Uganda</p>
-        <p>📞 <a href="tel:+256000000000">+256 000 000 000</a></p>
-        <p>✉️ <a href="mailto:info@kankitsi.co.ug">info@kankitsi.co.ug</a></p>
-        <p>🕐 Mon–Fri: 8:00am – 5:00pm</p>
+        <p><i class="fa fa-map-marker" style="margin-right:8px;"></i> Kasese Town, Kasese District, Uganda</p>
+        <p><i class="fa fa-phone" style="margin-right:8px;"></i><a href="tel:+256773836688">+256 773 836 688</a></p>
+         <p><i class="fa fa-envelope" style="margin-right:8px;"></i><a href="mailto:libotechs004@gmail.com">libotechs004@gmail.com</a></p>
+        <p><i class="fa fa-clock-o" style="margin-right:8px;"></i>Mon–Fri: 8:00am – 6:00pm</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>© 2024 Kankitsi Company Limited. All rights reserved. | Registered in Uganda</p>
-        <p class="footer-disclaimer">Loan information on this site is for general guidance only. Final terms are subject to assessment and agreement. Please confirm all rates, fees, and conditions with our office before applying.</p>
-      </div>
-    </div>
+    <div class="footer-bottom"><div class="container"><p>&copy; 2024 Kankitsi Company Limited. All rights reserved. | Registered in Uganda</p></div></div>
   </footer>
+  <!-- END FOOTER -->
 
+  <!-- JavaScript — controls sidebar and hero slideshow -->
+  <script src="main.js"></script>
 </body>
 </html>

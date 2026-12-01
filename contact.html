@@ -5,35 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact – Kankitsi Company Limited</title>
   <meta name="description" content="Contact Kankitsi Company Limited in Kasese, Uganda. Enquire about construction, supplies, or business loans." />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome: lets us use simple icon tags like <i class="fa fa-phone"></i> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
 </head>
 <body>
+
+
+
 
   <!-- HEADER -->
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="logo">
-        <span class="logo-icon">🏗</span>
+        <span class="logo-icon"><i class="fa fa-building"></i></span>
         <span class="logo-text">Kankitsi <span class="logo-thin">Company Limited</span></span>
       </a>
-      <button class="nav-toggle" aria-label="Open menu">
+      <button class="nav-toggle" id="sidebar-toggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
-      <nav class="main-nav" id="main-nav">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="construction.html">Construction &amp; Civil Works</a></li>
-          <li><a href="supplies.html">Supplies</a></li>
-          <li><a href="loans.html">Business Loans</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="contact.html" class="btn btn-nav active">Contact</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="sidebar-logo-icon"><i class="fa fa-building"></i></span>
+      <span class="sidebar-logo-text">Kankitsi</span>
+      <button class="sidebar-close" id="sidebar-close" aria-label="Close menu"><i class="fa fa-times"></i></button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="index.html"><span class="sidebar-icon"><i class="fa fa-home"></i></span> Home</a></li>
+        <li><a href="construction.html"><span class="sidebar-icon"><i class="fa fa-building"></i></span> Construction &amp; Civil Works</a></li>
+        <li><a href="supplies.html"><span class="sidebar-icon"><i class="fa fa-cube"></i></span> Supplies</a></li>
+        <li><a href="loans.html"><span class="sidebar-icon"><i class="fa fa-credit-card"></i></span> Business Loans</a></li>
+        <li><a href="projects.html"><span class="sidebar-icon"><i class="fa fa-file-text"></i></span> Projects</a></li>
+        <li><a href="about.html"><span class="sidebar-icon"><i class="fa fa-user"></i></span> About Us</a></li>
+        <li><a href="contact.html" class="sidebar-contact-link active"><span class="sidebar-icon"><i class="fa fa-phone"></i></span> Contact</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <p><i class="fa fa-map-marker" style="margin-right:8px;"></i>Kasese, Uganda</p>
+      <p><i class="fa fa-phone" style="margin-right:8px;"></i>+256 000 000 000</p>
+    </div>
+  </aside>
 
   <!-- PAGE HERO -->
   <section class="page-hero">
@@ -55,66 +74,66 @@
 
         <div class="contact-detail-items">
           <div class="contact-detail-item">
-            <span class="cd-icon">📍</span>
+            <span class="cd-icon"><i class="fa fa-map-marker" style="margin-right:8px;"></i></span>
             <div>
               <strong>Physical Address</strong>
               <span>Plot 6 Alexander Street<br>Kasese Municipality, Kasese District<br>Western Uganda</span>
             </div>
           </div>
           <div class="contact-detail-item">
-            <span class="cd-icon">📬</span>
+            <span class="cd-icon"></span>
             <div>
               <strong>Postal Address</strong>
               <span>P.O. Box [Number]<br>Kasese, Uganda</span>
             </div>
           </div>
           <div class="contact-detail-item">
-            <span class="cd-icon">📞</span>
+            <span class="cd-icon"><i class="fa fa-phone" style="margin-right:8px;"></i></span>
             <div>
               <strong>Telephone</strong>
-              <a href="tel:+256000000000">+256 000 000 000</a>
+              <a href="tel:+256773836688">+256 773 836 688</a>
             </div>
           </div>
           <div class="contact-detail-item">
-            <span class="cd-icon">✉️</span>
+            <span class="cd-icon"></span>
             <div>
               <strong>General Email</strong>
-              <a href="mailto:info@kankitsi.co.ug">info@kankitsi.co.ug</a>
+              <a href="mailto:libotechs@gmail.com">libotechs@gmail.com</a>
             </div>
           </div>
           <div class="contact-detail-item">
-            <span class="cd-icon">🕐</span>
+            <span class="cd-icon"></span>
             <div>
               <strong>Office Hours</strong>
-              <span>Monday – Friday: 8:00am – 5:00pm<br>Saturday: 9:00am – 1:00pm<br>Sunday &amp; Public Holidays: Closed</span>
+              <span>Monday – Friday: 8:00am – 6:00pm<br>Saturday: 8:00am – 5:00pm<br>Sunday &amp; Public Holidays: Closed</span>
             </div>
           </div>
         </div>
 
         <!-- Department contacts -->
         <div class="contact-depts">
-          <h3>Specific Enquiries</h3>
+          <h3>Specific Inquiries</h3>
           <div class="dept-cards">
             <div class="dept-card">
               <div>
-                <strong>🏗 Construction &amp; Civil Works</strong>
+                <strong>Construction &amp; Civil Works</strong>
                 <span>Quote requests, site visits, project discussions</span>
               </div>
-              <a href="tel:+256000000000">Call</a>
+              <a href="tel:+256773836688">Call</a>
             </div>
             <div class="dept-card">
               <div>
-                <strong>📦 Supplies</strong>
+                <strong>Supplies</strong>
                 <span>Supply quotations, orders, and deliveries</span>
               </div>
-              <a href="tel:+256000000000">Call</a>
+              <a href="tel:+256773836688">Call</a>
             </div>
             <div class="dept-card">
               <div>
-                <strong>💰 Business Loans</strong>
+                <strong>Business Loans</strong>
                 <span>Loan enquiries and application information</span>
               </div>
-              <a href="mailto:loans@kankitsi.co.ug">Email</a>
+              <a href="mailto:libotechs@gmail.com">Email</a>
             </div>
           </div>
         </div>
@@ -140,7 +159,7 @@
             <input type="email" id="c-email" name="email" placeholder="your@email.com" />
           </div>
           <div class="form-group">
-            <label for="c-subject">What Is Your Enquiry About? *</label>
+            <label for="c-subject">What Is Your Inquiry About? *</label>
             <select id="c-subject" name="subject" required>
               <option value="">— Please select —</option>
               <option>Construction or civil works quote</option>
@@ -156,54 +175,105 @@
             <textarea id="c-message" name="message" placeholder="Tell us what you need or ask us a question." required></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
-          <p class="form-note">* Required fields. We aim to respond within one working day. This form does not constitute a contract or commitment.</p>
+          <p class="form-note">* Required fields. We aim to respond within one working day.</p>
         </form>
       </div>
 
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ============================================================
+       MAP SECTION — Google Maps showing Kasese Municipality streets
+       This is an embedded Google Map (iframe type).
+       It shows the real streets of Kasese Municipality including
+       Alexander Street, Margherita Street, Rwenzori Road and others.
+       ============================================================ -->
+  <section class="section map-section">
+    <div class="container">
+
+      <div class="section-header">
+        <h2>
+          <i class="fa fa-map-marker" style="margin-right:10px;color:goldenrod;"></i>
+          Find Us on the Map
+        </h2>
+        <p>
+          We are on <strong>Plot 6, Alexander Street, Kasese Municipality,
+          Kasese District, Uganda</strong>.
+        </p>
+      </div>
+
+      <!-- Address bar -->
+      <div class="map-address-bar">
+        <div class="map-address-item">
+          <i class="fa fa-map-marker"></i>
+          <span>Plot 6 Alexander Street, Kasese Municipality, Kasese District</span>
+        </div>
+        <div class="map-address-item">
+          <i class="fa fa-phone"></i>
+          <span>+256 773 836 688</span>
+        </div>
+        <div class="map-address-item">
+          <i class="fa fa-clock-o"></i>
+          <span>Mon–Fri: 8:00am–6:00pm &nbsp;|&nbsp; Sat: 8:00am–5:00pm</span>
+        </div>
+      </div>
+
+  
+
+      <!--HOW THIS MAP WORKS:-->
+      <div class="map-wrapper" style="margin-top:24px;">
+        <iframe
+          title="Kasese Municipality, Kasese District — Street Map with Alexander Street"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15957.2!2d30.0762!3d0.1836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1769b93b55555555%3A0x0!2sKasese+Municipality%2C+Kasese+District%2C+Uganda!5e0!3m2!1sen!2sug!4v1700000000000!5m2!1sen!2sug"
+          width="100%"
+          height="520"
+          style="border:0; border-radius:12px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <!-- Button opens the full Google Maps in a new tab -->
+      <div style="text-align:center; margin-top:20px;">
+        <a href="https://www.google.com/maps/place/Kasese+Municipality/@0.1836,30.0862,15z"
+           target="_blank"
+           class="btn btn-primary">
+          <i class="fa fa-external-link" style="margin-right:8px;"></i>
+          Open Full Map in Google Maps
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <!-- END MAP SECTION -->
+
+
+    <!-- FOOTER — four columns: brand, services, company, contact -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo footer-logo">
-          <span class="logo-icon">🏗</span>
+          <span class="logo-icon"><i class="fa fa-building"></i></span>
           <span class="logo-text">Kankitsi <span class="logo-thin">Company Limited</span></span>
         </a>
         <p>Construction, supplies, and business loans serving Kasese and the Rwenzori region of Uganda.</p>
       </div>
-      <div class="footer-links">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="construction.html">Construction &amp; Civil Works</a></li>
-          <li><a href="supplies.html">General Supplies</a></li>
-          <li><a href="loans.html">Business Loans</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="projects.html">Our Projects</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
+      <div class="footer-links"><h4>Services</h4><ul><li><a href="construction.html">Construction &amp; Civil Works</a></li><li><a href="supplies.html">General Supplies</a></li><li><a href="loans.html">Business Loans</a></li></ul></div>
+      <div class="footer-links"><h4>Company</h4><ul><li><a href="projects.html">Our Projects</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
       <div class="footer-contact">
         <h4>Contact Us</h4>
-        <p>📍 Kasese Town, Kasese District, Uganda</p>
-        <p>📞 <a href="tel:+256000000000">+256 000 000 000</a></p>
-        <p>✉️ <a href="mailto:info@kankitsi.co.ug">info@kankitsi.co.ug</a></p>
-        <p>🕐 Mon–Fri: 8:00am – 5:00pm</p>
+        <p><i class="fa fa-map-marker" style="margin-right:8px;"></i> Kasese Town, Kasese District, Uganda</p>
+        <p><i class="fa fa-phone" style="margin-right:8px;"></i><a href="tel:+256773836688">+256 773 836 688</a></p>
+        <p><i class="fa fa-envelope" style="margin-right:8px;"></i><a href="mailto:libotechs004@gmail.com">libotechs004@gmail.com</a></p>
+        <p><i class="fa fa-clock-o" style="margin-right:8px;"></i>Mon–Fri: 8:00am – 6:00pm</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>© 2024 Kankitsi Company Limited. All rights reserved. | Registered in Uganda</p>
-        <p class="footer-disclaimer">Loan information on this site is for general guidance only. Final terms are subject to assessment and agreement. Please confirm all rates, fees, and conditions with our office before applying.</p>
-      </div>
-    </div>
+    <div class="footer-bottom"><div class="container"><p>&copy; 2024 Kankitsi Company Limited. All rights reserved. | Registered in Uganda</p></div></div>
   </footer>
+  <!-- END FOOTER -->
 
+  <!-- JavaScript — controls sidebar and hero slideshow -->
+  <script src="main.js"></script>
 </body>
 </html>
