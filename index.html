@@ -1,57 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<!--
-  ============================================================
-  KANKITSI COMPANY LIMITED  —  Home Page  (index.html)
-  ============================================================
-  Author  : [Your Name]
-  Course  : Web Design Assignment
-  Purpose : Home page for a construction, supplies and loans
-            company based in Kasese, Uganda.
-  Files   : style.css  — all the colours and layout styling
-            main.js    — makes the sidebar open and close
-  ============================================================
--->
-
 <head>
-  <!-- Character encoding: allows all letters and symbols to display -->
+  
   <meta charset="UTF-8" />
 
-  <!-- Makes the page fit correctly on mobile phones -->
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- The title that appears on the browser tab -->
+  
   <title>Kankitsi Company Limited – Construction, Supplies &amp; Business Loans</title>
 
-  <!-- Short description used by Google and other search engines -->
+  
   <meta name="description" content="Construction, general supplies, and business loans in Kasese, Uganda." />
 
-  <!-- Link to our CSS file that controls all the styling -->
+  
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Font Awesome — this gives us simple icon tags like <i class="fa fa-phone"></i>
-       We load it from the internet (CDN) so we do not need to download anything -->
+  
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
 
-  <!-- Google Fonts — loads the two fonts used on this site -->
+  
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet" />
 </head>
 
 <body>
 
-  <!-- ============================================================
-       HEADER — the sticky bar at the top of every page
-       It contains the company logo and the menu button.
-       ============================================================ -->
+  
   <header class="site-header">
     <div class="container nav-wrap">
 
-      <!-- Company logo: icon + company name -->
+      
       <a href="index.html" class="logo">
         <span class="logo-icon">
-          <!-- Building icon from Font Awesome -->
+          
           <i class="fa fa-building"></i>
         </span>
         <span class="logo-text">
@@ -59,8 +42,7 @@
         </span>
       </a>
 
-      <!-- Hamburger button — the three lines that open the sidebar.
-           Each <span> becomes one horizontal line (styled in CSS). -->
+      
       <button class="nav-toggle" id="sidebar-toggle"
               aria-label="Open menu" aria-expanded="false">
         <span></span>
@@ -71,36 +53,31 @@
     </div>
   </header>
 
+  
 
-  <!-- ============================================================
-       SIDEBAR — the slide-in menu on the left side.
-       It opens when you click the hamburger button.
-       main.js controls the open and close behaviour.
-       ============================================================ -->
-
-  <!-- This dark overlay appears behind the sidebar when it is open -->
+  
   <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
   <aside class="sidebar" id="sidebar">
 
-    <!-- Top of the sidebar: small logo and a close button -->
+    
     <div class="sidebar-header">
       <span class="sidebar-logo-icon">
         <i class="fa fa-building"></i>
       </span>
       <span class="sidebar-logo-text">Kankitsi</span>
 
-      <!-- Clicking this X button closes the sidebar -->
+      
       <button class="sidebar-close" id="sidebar-close" aria-label="Close menu">
         <i class="fa fa-times"></i>
       </button>
     </div>
 
-    <!-- The navigation links in the sidebar -->
+    
     <nav class="sidebar-nav">
       <ul>
 
-        <!-- class="active" puts a gold highlight on the current page link -->
+        
         <li>
           <a href="index.html" class="active">
             <span class="sidebar-icon"><i class="fa fa-home"></i></span>
@@ -143,7 +120,7 @@
           </a>
         </li>
 
-        <!-- Contact uses a gold button style (sidebar-contact-link class) -->
+        
         <li>
           <a href="contact.html" class="sidebar-contact-link">
             <span class="sidebar-icon"><i class="fa fa-phone"></i></span>
@@ -154,7 +131,7 @@
       </ul>
     </nav>
 
-    <!-- Small contact details at the bottom of the sidebar -->
+    
     <div class="sidebar-footer">
       <p>
         <i class="fa fa-map-marker" style="margin-right:8px;"></i>
@@ -169,15 +146,12 @@
   </aside>
   <!-- END SIDEBAR -->
 
-
-  <!-- ============================================================
-       HERO SECTION — the large banner at the top of the home page
-       ============================================================ -->
+  
   <section class="hero">
     <div class="hero-bg-overlay"></div>
     <div class="container hero-content">
 
-      <!-- Small badge above the main heading -->
+      
       <span class="hero-badge">Based in Kasese, Uganda</span>
 
       <!-- Main heading -->
@@ -192,7 +166,7 @@
         and enterprises across the Rwenzori region.
       </p>
 
-      <!-- Two buttons that take the user to other pages -->
+      
       <div class="hero-ctas">
         <a href="construction.html" class="btn btn-primary">
           Request a Construction Quote
@@ -204,17 +178,14 @@
 
     </div>
 
-    <!-- Small scroll hint arrow at the bottom of the hero -->
+    
     <div class="hero-scroll-hint">
       <i class="fa fa-arrow-down"></i>
     </div>
   </section>
   <!-- END HERO -->
 
-
-  <!-- ============================================================
-       TRUST BAR — four quick facts about the company
-       ============================================================ -->
+  
   <div class="trust-bar">
     <div class="container trust-items">
 
@@ -242,10 +213,7 @@
   </div>
   <!-- END TRUST BAR -->
 
-
-  <!-- ============================================================
-       SERVICES OVERVIEW — three cards showing our main services
-       ============================================================ -->
+  
   <section class="section services-overview">
     <div class="container">
 
@@ -273,7 +241,7 @@
           <a href="construction.html" class="btn btn-secondary">Learn More</a>
         </div>
 
-        <!-- Service card 2: Supplies — marked as "Popular" -->
+        
         <div class="service-card service-card--featured">
           <div class="service-badge-featured">Popular</div>
           <div class="service-icon">
@@ -291,7 +259,7 @@
           <a href="supplies.html" class="btn btn-primary">Learn More</a>
         </div>
 
-        <!-- Service card 3: Business Loans -->
+        
         <div class="service-card">
           <div class="service-icon">
             <i class="fa fa-credit-card"></i>
@@ -313,10 +281,7 @@
   </section>
   <!-- END SERVICES OVERVIEW -->
 
-
-  <!-- ============================================================
-       WHY CHOOSE US — four reasons why clients choose Kankitsi
-       ============================================================ -->
+  
   <section class="section why-us">
     <div class="container why-us-inner">
 
@@ -373,7 +338,7 @@
         </div>
       </div>
 
-      <!-- Photo placeholder — replace with a real company photo -->
+      
       <div class="why-us-image">
         <div class="image-placeholder large">
 
@@ -386,10 +351,7 @@
   </section>
   <!-- END WHY CHOOSE US -->
 
-
-  <!-- ============================================================
-       RECENT PROJECTS — three sample project cards
-       ============================================================ -->
+  
   <section class="section projects-preview">
     <div class="container">
 
@@ -458,10 +420,7 @@
   </section>
   <!-- END RECENT PROJECTS -->
 
-
-  <!-- ============================================================
-       LOAN HIGHLIGHT — a section promoting the loans service
-       ============================================================ -->
+  
   <section class="section loan-highlight">
     <div class="container loan-highlight-inner">
 
@@ -480,7 +439,7 @@
         <a href="loans.html" class="btn btn-primary">Find Out More</a>
       </div>
 
-      <!-- Right: white card with 4 steps to apply -->
+      
       <div class="loan-highlight-card">
         <h3>How to Apply</h3>
         <ol class="apply-steps">
@@ -496,10 +455,7 @@
   </section>
   <!-- END LOAN HIGHLIGHT -->
 
-
-  <!-- ============================================================
-       CONTACT STRIP — a gold bar with two call-to-action buttons
-       ============================================================ -->
+  
   <section class="section contact-strip">
     <div class="container contact-strip-inner">
 
@@ -509,7 +465,7 @@
       </div>
 
       <div class="contact-strip-actions">
-        <!-- href="tel:..." makes this a clickable phone call on mobile -->
+        
         <a href="tel:+25673836688" class="btn btn-primary">
           <i class="fa fa-phone" style="margin-right:8px;"></i>
           Call Us Now
@@ -523,14 +479,11 @@
   </section>
   <!-- END CONTACT STRIP -->
 
-
-  <!-- ============================================================
-       FOOTER — four columns at the bottom of the page
-       ============================================================ -->
+  
   <footer class="site-footer">
     <div class="container footer-grid">
 
-      <!-- Column 1: Company name and short description -->
+      
       <div class="footer-brand">
         <a href="index.html" class="logo footer-logo">
           <span class="logo-icon">
@@ -544,7 +497,7 @@
            and the Rwenzori region of Uganda.</p>
       </div>
 
-      <!-- Column 2: Links to service pages -->
+      
       <div class="footer-links">
         <h4>Services</h4>
         <ul>
@@ -554,7 +507,7 @@
         </ul>
       </div>
 
-      <!-- Column 3: Links to company pages -->
+      
       <div class="footer-links">
         <h4>Company</h4>
         <ul>
@@ -564,7 +517,7 @@
         </ul>
       </div>
 
-      <!-- Column 4: Contact details with icons -->
+      
       <div class="footer-contact">
         <h4>Contact Us</h4>
 
@@ -606,8 +559,7 @@
   </footer>
   <!-- END FOOTER -->
 
-
-  <!-- JavaScript file — loaded last so the whole page loads before the script runs -->
+  
   <script src="main.js"></script>
 
 </body>
